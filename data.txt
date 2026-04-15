@@ -1,0 +1,13 @@
+Tell me about yourself → Start with your background, then skills, then goals.
+
+What are your strengths → Mention 2 strengths with examples.
+
+What are your weaknesses → Be honest but show improvement.
+
+Why should we hire you → Align your skills with company needs.
+
+Explain logistic regression → It is a classification algorithm used to predict probabilities using a sigmoid function.
+
+What is overfitting → When a model performs well on training data but poorly on unseen data.
+
+What is a project you worked on → Explain problem, approach, tools used, and results.
